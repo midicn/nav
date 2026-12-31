@@ -14,6 +14,7 @@ This curated discovery index grants no model-training or third-party material ri
 ## 内容入口
 
 - [音乐导航 · midicn Music Directory](https://nav.midicn.com/): 查找 midicn 分站与音乐网站，按用途搜索和筛选。
+- [资源推荐清单 · midicn Music Directory](https://nav.midicn.com/lists/): 按学习目标与制作任务组织的音乐资源推荐清单，附最近核验状态。
 
 ## English
 
